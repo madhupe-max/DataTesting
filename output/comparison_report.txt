@@ -3,35 +3,35 @@ Pandas Feed Comparison Report
 Source: data/stock_accounts_source.csv
 Target: data/stock_accounts_target.csv
 
-Source rows: 1052365
-Target rows: 1051509
-Duplicate key rows (source): 14
-Duplicate key rows (target): 16
-Missing in target: 3416
-New in target: 2560
-Changed matching keys: 6978
+Source rows: 420943
+Target rows: 420562
+Duplicate key rows (source): 0
+Duplicate key rows (target): 0
+Missing in target: 1390
+New in target: 1009
+Changed matching keys: 2808
 Columns only in source: []
 Columns only in target: []
 
 Changed column counts:
-  - quantity: 14
-  - price: 14
-  - market_value: 14
-  - cash_available: 6978
-  - margin_used: 14
-  - daily_pnl: 6978
-  - open_positions: 14
-  - risk_score: 14
-  - side: 4
-  - status: 4647
+  - quantity: 0
+  - price: 0
+  - market_value: 0
+  - cash_available: 2808
+  - margin_used: 0
+  - daily_pnl: 2808
+  - open_positions: 0
+  - risk_score: 0
+  - side: 0
+  - status: 1870
 
 Numeric total deltas (target - source):
   - quantity: 0.0000
   - price: 0.0000
   - market_value: 0.0000
-  - cash_available: 26682783.9200
+  - cash_available: 10137292.8700
   - margin_used: 0.0000
-  - daily_pnl: 44224.1500
+  - daily_pnl: 22064.9500
   - open_positions: 0.0000
   - risk_score: 0.0000
 
