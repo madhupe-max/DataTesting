@@ -9,6 +9,20 @@ It has two core scripts:
    - A target feed (`data/stock_accounts_target.csv`) derived from source with intentional drift
 2. `compare_feeds.py` compares source and target feeds and writes reconciliation outputs into `output/`.
 
+## Quick Start
+
+Run this from project root:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python3 generate_feeds.py --min-size-mb 100 --seed 42
+python3 compare_feeds.py
+```
+
+Then open `output/comparison_report.txt` for the summary and the CSV files in `output/` for details.
+
 ## What This Project Is Useful For
 
 - Data migration testing
